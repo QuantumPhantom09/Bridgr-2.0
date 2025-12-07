@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Bridgr",
+    "slug": "bridgr",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "extra": {
+      "API_URL": "http://localhost:4000"
+    }
+  }
+}
